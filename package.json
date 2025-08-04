@@ -1,0 +1,21 @@
+{
+  "name": "rag-chatbot",
+  "version": "1.0.0",
+  "description": "RAG Chatbot with TypeScript, Socket.io, and Milvus",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "build": "npm run build --workspaces",
+    "load-data": "npm run load-data --workspace=backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
